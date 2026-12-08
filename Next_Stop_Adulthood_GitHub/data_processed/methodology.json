@@ -1,0 +1,1402 @@
+{
+  "Works Cited": [
+    {
+      "ID": "GEO",
+      "Organization / dataset": "US Census Bureau Gazetteer",
+      "Data period": "2025",
+      "Original filename": "2025_Gaz_counties_national.zip",
+      "Source URL": "https://www.census.gov/geographies/reference-files/time-series/geo/gazetteer-files.html",
+      "Local file checks": [
+        {
+          "filename": "2025_Gaz_counties_national.zip",
+          "sha256": "4c90d0f805779923b5958ab13d0c1e9b99fe4932b786bfcf75dd739bb2dcb4ea"
+        }
+      ]
+    },
+    {
+      "ID": "POP",
+      "Organization / dataset": "US Census Bureau ACS DP05",
+      "Data period": "2020–2024",
+      "Original filename": "ACSDP5Y2024.DP05_2026-12-06T224709.zip",
+      "Source URL": "https://data.census.gov/table/ACSDP5Y2024.DP05",
+      "Local file checks": [
+        {
+          "filename": "ACSDP5Y2024.DP05_2026-12-06T224709.zip",
+          "sha256": "21fa00664a9970c170647091e8f6062d991faf8e3067c599b23bd956c0fa194f"
+        }
+      ]
+    },
+    {
+      "ID": "INC",
+      "Organization / dataset": "US Census Bureau ACS S1903",
+      "Data period": "2020–2024",
+      "Original filename": "productDownload_2026-12-06T225116.zip",
+      "Source URL": "https://data.census.gov/table/ACSST5Y2024.S1903",
+      "Local file checks": [
+        {
+          "filename": "productDownload_2026-12-06T225116.zip",
+          "sha256": "c28586a708acc852c2d2cc4f41800ac212a2b27eeaa08abf6ddf0f17f7524420"
+        }
+      ]
+    },
+    {
+      "ID": "COMM",
+      "Organization / dataset": "US Census Bureau ACS S0801",
+      "Data period": "2020–2024",
+      "Original filename": "ACSST5Y2024.S0801_2026-12-06T230301.zip",
+      "Source URL": "https://data.census.gov/table/ACSST5Y2024.S0801",
+      "Local file checks": [
+        {
+          "filename": "ACSST5Y2024.S0801_2026-12-06T230301.zip",
+          "sha256": "43ee3abb51958fd4e484faab078b30931a98e70aa2e27e7ec1c5fe559aca01f4"
+        }
+      ]
+    },
+    {
+      "ID": "HOME",
+      "Organization / dataset": "Zillow ZHVI",
+      "Data period": "September 2026",
+      "Original filename": "County_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month (1).csv",
+      "Source URL": "https://www.zillow.com/research/data/",
+      "Local file checks": [
+        {
+          "filename": "County_zhvi_uc_sfrcondo_tier_0.33_0.67_sm_sa_month (1).csv",
+          "sha256": "4e548afbc01d7b35cd9f9448766345739fa9881ea776e9fb1f734284ba847521"
+        }
+      ]
+    },
+    {
+      "ID": "RENT",
+      "Organization / dataset": "Zillow ZORI",
+      "Data period": "September 2026",
+      "Original filename": "County_zori_uc_sfrcondomfr_sm_month.csv",
+      "Source URL": "https://www.zillow.com/research/data/",
+      "Local file checks": [
+        {
+          "filename": "County_zori_uc_sfrcondomfr_sm_month.csv",
+          "sha256": "e099a1dfd039865230703ee4be27b78b918128aa525f854a6cd482cd7df11f40"
+        }
+      ]
+    },
+    {
+      "ID": "CBP",
+      "Organization / dataset": "US Census Bureau County Business Patterns",
+      "Data period": "2023",
+      "Original filename": "cbp23co.zip",
+      "Source URL": "https://www.census.gov/data/datasets/2023/econ/cbp/2023-cbp.html",
+      "Local file checks": [
+        {
+          "filename": "cbp23co.zip",
+          "sha256": "e9539e96ceb91608ad44ab1cfc651d7c1ff9b88bddfe7a8ff64134ccde6e9603"
+        }
+      ]
+    },
+    {
+      "ID": "ERS",
+      "Organization / dataset": "USDA Economic Research Service",
+      "Data period": "2018–2023",
+      "Original filename": "Unemployment2023 (1).xlsx",
+      "Source URL": "https://www.ers.usda.gov/data-products/county-level-data-sets/",
+      "Local file checks": [
+        {
+          "filename": "Unemployment2023 (1).xlsx",
+          "sha256": "a997974255a85d8ef5d37d3e1a38719f12feff6225c6c1bf8aed974a62811fe3"
+        }
+      ]
+    },
+    {
+      "ID": "CHR",
+      "Organization / dataset": "County Health Rankings & Roadmaps",
+      "Data period": "2025 release",
+      "Original filename": "2025 County Health Rankings Data - v4.xlsx",
+      "Source URL": "https://www.countyhealthrankings.org/",
+      "Local file checks": [
+        {
+          "filename": "2025 County Health Rankings Data - v4.xlsx",
+          "sha256": "29775f15f4c1598fc644d79993d119eb84cc53b41e60ebc09dd8f04214c49bd2"
+        }
+      ]
+    },
+    {
+      "ID": "MAP",
+      "Organization / dataset": "BLS OEWS geographic definitions",
+      "Data period": "May 2024",
+      "Original filename": "area_definitions_m2024.xlsx",
+      "Source URL": "https://www.bls.gov/oes/2024/may/msa_def.htm",
+      "Local file checks": [
+        {
+          "filename": "area_definitions_m2024.xlsx",
+          "sha256": "ff1c45c9746802355856443c0dc948f00f0a85bcb1d92fcd1463d7137fccfbf3"
+        }
+      ]
+    },
+    {
+      "ID": "QCEW",
+      "Organization / dataset": "BLS Quarterly Census of Employment and Wages",
+      "Data period": "2024",
+      "Original filename": "2024_all_county_high_level.zip",
+      "Source URL": "https://www.bls.gov/cew/downloadable-data-files.htm",
+      "Local file checks": [
+        {
+          "filename": "2024_all_county_high_level.zip",
+          "sha256": "627c23fffc430ac969888eea829faeecbdebdbbb78c6a5dd79183c1288769ace"
+        }
+      ]
+    },
+    {
+      "ID": "OEWS",
+      "Organization / dataset": "BLS Occupational Employment and Wage Statistics",
+      "Data period": "May 2024",
+      "Original filename": "oesm24ma.zip",
+      "Source URL": "https://www.bls.gov/oes/tables.htm",
+      "Local file checks": [
+        {
+          "filename": "oesm24ma.zip",
+          "sha256": "7bf915fc47e464983c5b8b8200d63a733ef90275c7af0576b78875e5b04d35d9"
+        }
+      ]
+    },
+    {
+      "ID": "NOAA",
+      "Organization / dataset": "NOAA NCEI nClimDiv county temperature",
+      "Data period": "2015–2024",
+      "Original filename": "NOAA_County_Temperatures.txt.txt",
+      "Source URL": "https://www.ncei.noaa.gov/pub/data/cirs/climdiv/",
+      "Local file checks": [
+        {
+          "filename": "NOAA_County_Temperatures.txt.txt",
+          "sha256": "ea6a159d3ad9a25b60cce6e3889d79898e17cf4e29b3d2c2282d19d7fb073a4d"
+        }
+      ]
+    },
+    {
+      "ID": "CHR-DOC",
+      "Organization / dataset": "County Health Rankings supporting documentation",
+      "Data period": "2025",
+      "Original filename": "DataDictionary_2025.xlsx; 2025 Limitations of Data Comparability Across States.pdf",
+      "Source URL": "https://www.countyhealthrankings.org/",
+      "Local file checks": [
+        {
+          "filename": "DataDictionary_2025.xlsx",
+          "sha256": "b98c728a120f129527e98038b9468a79c8a1dddddc4e96913588a018a1dbc115"
+        },
+        {
+          "filename": "2025 Limitations of Data Comparability Across States.pdf",
+          "sha256": "f385b335093383516eced5ae6584618084f1eb0fec4aa3c1449380750b2ce1e1"
+        }
+      ]
+    }
+  ],
+  "Data Dictionary": [
+    {
+      "Field": "county_fips",
+      "Definition / method": "county fips",
+      "Units": "text",
+      "Source ID": "GEO",
+      "Named source": "US Census Bureau Gazetteer",
+      "Data period": "2025",
+      "Direction (proposed)": "Not scored",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "county",
+      "Definition / method": "county",
+      "Units": "text",
+      "Source ID": "GEO",
+      "Named source": "US Census Bureau Gazetteer",
+      "Data period": "2025",
+      "Direction (proposed)": "Not scored",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "state",
+      "Definition / method": "state",
+      "Units": "text",
+      "Source ID": "GEO",
+      "Named source": "US Census Bureau Gazetteer",
+      "Data period": "2025",
+      "Direction (proposed)": "Not scored",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "latitude",
+      "Definition / method": "latitude",
+      "Units": "decimal degrees",
+      "Source ID": "GEO",
+      "Named source": "US Census Bureau Gazetteer",
+      "Data period": "2025",
+      "Direction (proposed)": "Not scored",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "longitude",
+      "Definition / method": "longitude",
+      "Units": "decimal degrees",
+      "Source ID": "GEO",
+      "Named source": "US Census Bureau Gazetteer",
+      "Data period": "2025",
+      "Direction (proposed)": "Not scored",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "land_sqmi",
+      "Definition / method": "land sqmi",
+      "Units": "square miles",
+      "Source ID": "GEO",
+      "Named source": "US Census Bureau Gazetteer",
+      "Data period": "2025",
+      "Direction (proposed)": "Not scored",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "population",
+      "Definition / method": "population",
+      "Units": "people",
+      "Source ID": "POP",
+      "Named source": "US Census Bureau ACS DP05",
+      "Data period": "2020–2024",
+      "Direction (proposed)": "Closest to preference",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "age_20_24",
+      "Definition / method": "age 20 24",
+      "Units": "people",
+      "Source ID": "POP",
+      "Named source": "US Census Bureau ACS DP05",
+      "Data period": "2020–2024",
+      "Direction (proposed)": "Not scored",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "age_25_34",
+      "Definition / method": "age 25 34",
+      "Units": "people",
+      "Source ID": "POP",
+      "Named source": "US Census Bureau ACS DP05",
+      "Data period": "2020–2024",
+      "Direction (proposed)": "Not scored",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "median_household_income",
+      "Definition / method": "median household income",
+      "Units": "USD/year",
+      "Source ID": "INC",
+      "Named source": "US Census Bureau ACS S1903",
+      "Data period": "2020–2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "commute_minutes",
+      "Definition / method": "commute minutes; commute proxy, not road quality",
+      "Units": "minutes",
+      "Source ID": "COMM",
+      "Named source": "US Census Bureau ACS S0801",
+      "Data period": "2020–2024",
+      "Direction (proposed)": "Lower",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "drive_alone_pct",
+      "Definition / method": "drive alone pct; commute proxy, not road quality",
+      "Units": "percent",
+      "Source ID": "COMM",
+      "Named source": "US Census Bureau ACS S0801",
+      "Data period": "2020–2024",
+      "Direction (proposed)": "Closest to preference",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "transit_pct",
+      "Definition / method": "transit pct; commute proxy, not road quality",
+      "Units": "percent",
+      "Source ID": "COMM",
+      "Named source": "US Census Bureau ACS S0801",
+      "Data period": "2020–2024",
+      "Direction (proposed)": "Closest to preference",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "work_home_pct",
+      "Definition / method": "work home pct; commute proxy, not road quality",
+      "Units": "percent",
+      "Source ID": "COMM",
+      "Named source": "US Census Bureau ACS S0801",
+      "Data period": "2020–2024",
+      "Direction (proposed)": "Closest to preference",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "long_commute_pct",
+      "Definition / method": "long commute pct; commute proxy, not road quality",
+      "Units": "percent",
+      "Source ID": "COMM",
+      "Named source": "US Census Bureau ACS S0801",
+      "Data period": "2020–2024",
+      "Direction (proposed)": "Lower",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "home_value_sep2026",
+      "Definition / method": "home value sep2026",
+      "Units": "USD",
+      "Source ID": "HOME",
+      "Named source": "Zillow ZHVI",
+      "Data period": "September 2026",
+      "Direction (proposed)": "Lower",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "rent_sep2026",
+      "Definition / method": "rent sep2026",
+      "Units": "USD/month",
+      "Source ID": "RENT",
+      "Named source": "Zillow ZORI",
+      "Data period": "September 2026",
+      "Direction (proposed)": "Lower",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "young_adult_pct",
+      "Definition / method": "100 × (ages 20–24 + ages 25–34) / population",
+      "Units": "percent",
+      "Source ID": "POP",
+      "Named source": "US Census Bureau ACS DP05",
+      "Data period": "2020–2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "rent_household_income_pct",
+      "Definition / method": "100 × 12 × monthly rent / median household income",
+      "Units": "percent",
+      "Source ID": "RENT+INC",
+      "Named source": "Zillow ZORI + US Census Bureau ACS S1903",
+      "Data period": "September 2026 / 2020–2024",
+      "Direction (proposed)": "Lower",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "bars",
+      "Definition / method": "bars",
+      "Units": "establishments",
+      "Source ID": "CBP",
+      "Named source": "US Census Bureau County Business Patterns",
+      "Data period": "2023",
+      "Direction (proposed)": "Not scored",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "bars_per_10k",
+      "Definition / method": "10000 × establishment count / population",
+      "Units": "establishments/10,000 people",
+      "Source ID": "CBP+POP",
+      "Named source": "US Census Bureau County Business Patterns + US Census Bureau ACS DP05",
+      "Data period": "2023 / 2020–2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "full_service_restaurants",
+      "Definition / method": "full service restaurants",
+      "Units": "establishments",
+      "Source ID": "CBP",
+      "Named source": "US Census Bureau County Business Patterns",
+      "Data period": "2023",
+      "Direction (proposed)": "Not scored",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "full_service_restaurants_per_10k",
+      "Definition / method": "10000 × establishment count / population",
+      "Units": "establishments/10,000 people",
+      "Source ID": "CBP+POP",
+      "Named source": "US Census Bureau County Business Patterns + US Census Bureau ACS DP05",
+      "Data period": "2023 / 2020–2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "limited_service_restaurants",
+      "Definition / method": "limited service restaurants",
+      "Units": "establishments",
+      "Source ID": "CBP",
+      "Named source": "US Census Bureau County Business Patterns",
+      "Data period": "2023",
+      "Direction (proposed)": "Not scored",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "limited_service_restaurants_per_10k",
+      "Definition / method": "10000 × establishment count / population",
+      "Units": "establishments/10,000 people",
+      "Source ID": "CBP+POP",
+      "Named source": "US Census Bureau County Business Patterns + US Census Bureau ACS DP05",
+      "Data period": "2023 / 2020–2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "snack_beverage_shops",
+      "Definition / method": "snack beverage shops",
+      "Units": "establishments",
+      "Source ID": "CBP",
+      "Named source": "US Census Bureau County Business Patterns",
+      "Data period": "2023",
+      "Direction (proposed)": "Not scored",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "snack_beverage_shops_per_10k",
+      "Definition / method": "10000 × establishment count / population",
+      "Units": "establishments/10,000 people",
+      "Source ID": "CBP+POP",
+      "Named source": "US Census Bureau County Business Patterns + US Census Bureau ACS DP05",
+      "Data period": "2023 / 2020–2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "arts_recreation",
+      "Definition / method": "arts recreation",
+      "Units": "establishments",
+      "Source ID": "CBP",
+      "Named source": "US Census Bureau County Business Patterns",
+      "Data period": "2023",
+      "Direction (proposed)": "Not scored",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "arts_recreation_per_10k",
+      "Definition / method": "10000 × establishment count / population",
+      "Units": "establishments/10,000 people",
+      "Source ID": "CBP+POP",
+      "Named source": "US Census Bureau County Business Patterns + US Census Bureau ACS DP05",
+      "Data period": "2023 / 2020–2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "retail",
+      "Definition / method": "retail",
+      "Units": "establishments",
+      "Source ID": "CBP",
+      "Named source": "US Census Bureau County Business Patterns",
+      "Data period": "2023",
+      "Direction (proposed)": "Not scored",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "retail_per_10k",
+      "Definition / method": "10000 × establishment count / population",
+      "Units": "establishments/10,000 people",
+      "Source ID": "CBP+POP",
+      "Named source": "US Census Bureau County Business Patterns + US Census Bureau ACS DP05",
+      "Data period": "2023 / 2020–2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "finance_establishments",
+      "Definition / method": "finance establishments",
+      "Units": "establishments",
+      "Source ID": "CBP",
+      "Named source": "US Census Bureau County Business Patterns",
+      "Data period": "2023",
+      "Direction (proposed)": "Not scored",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "finance_establishments_per_10k",
+      "Definition / method": "10000 × establishment count / population",
+      "Units": "establishments/10,000 people",
+      "Source ID": "CBP+POP",
+      "Named source": "US Census Bureau County Business Patterns + US Census Bureau ACS DP05",
+      "Data period": "2023 / 2020–2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "transport_establishments",
+      "Definition / method": "transport establishments",
+      "Units": "establishments",
+      "Source ID": "CBP",
+      "Named source": "US Census Bureau County Business Patterns",
+      "Data period": "2023",
+      "Direction (proposed)": "Not scored",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "transport_establishments_per_10k",
+      "Definition / method": "10000 × establishment count / population",
+      "Units": "establishments/10,000 people",
+      "Source ID": "CBP+POP",
+      "Named source": "US Census Bureau County Business Patterns + US Census Bureau ACS DP05",
+      "Data period": "2023 / 2020–2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "fitness",
+      "Definition / method": "fitness",
+      "Units": "establishments",
+      "Source ID": "CBP",
+      "Named source": "US Census Bureau County Business Patterns",
+      "Data period": "2023",
+      "Direction (proposed)": "Not scored",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "fitness_per_10k",
+      "Definition / method": "10000 × establishment count / population",
+      "Units": "establishments/10,000 people",
+      "Source ID": "CBP+POP",
+      "Named source": "US Census Bureau County Business Patterns + US Census Bureau ACS DP05",
+      "Data period": "2023 / 2020–2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "golf",
+      "Definition / method": "golf",
+      "Units": "establishments",
+      "Source ID": "CBP",
+      "Named source": "US Census Bureau County Business Patterns",
+      "Data period": "2023",
+      "Direction (proposed)": "Not scored",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "golf_per_10k",
+      "Definition / method": "10000 × establishment count / population",
+      "Units": "establishments/10,000 people",
+      "Source ID": "CBP+POP",
+      "Named source": "US Census Bureau County Business Patterns + US Census Bureau ACS DP05",
+      "Data period": "2023 / 2020–2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "cinemas",
+      "Definition / method": "cinemas",
+      "Units": "establishments",
+      "Source ID": "CBP",
+      "Named source": "US Census Bureau County Business Patterns",
+      "Data period": "2023",
+      "Direction (proposed)": "Not scored",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "cinemas_per_10k",
+      "Definition / method": "10000 × establishment count / population",
+      "Units": "establishments/10,000 people",
+      "Source ID": "CBP+POP",
+      "Named source": "US Census Bureau County Business Patterns + US Census Bureau ACS DP05",
+      "Data period": "2023 / 2020–2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "employment_growth_2018_2023_pct",
+      "Definition / method": "100 × (employment 2023 − employment 2018) / employment 2018",
+      "Units": "percent",
+      "Source ID": "ERS",
+      "Named source": "USDA Economic Research Service",
+      "Data period": "2018–2023",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "some_college_pct",
+      "Definition / method": "Adults age 25–44 with some postsecondary education",
+      "Units": "percent",
+      "Source ID": "CHR",
+      "Named source": "County Health Rankings & Roadmaps",
+      "Data period": "2025 release",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "wage_region_code",
+      "Definition / method": "wage region code",
+      "Units": "text",
+      "Source ID": "MAP",
+      "Named source": "BLS OEWS geographic definitions",
+      "Data period": "May 2024",
+      "Direction (proposed)": "Not scored",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "wage_region_name",
+      "Definition / method": "wage region name",
+      "Units": "text",
+      "Source ID": "MAP",
+      "Named source": "BLS OEWS geographic definitions",
+      "Data period": "May 2024",
+      "Direction (proposed)": "Not scored",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "qcew_all_annual_pay_2024",
+      "Definition / method": "qcew all annual pay 2024",
+      "Units": "USD/year",
+      "Source ID": "QCEW",
+      "Named source": "BLS Quarterly Census of Employment and Wages",
+      "Data period": "2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "qcew_all_employment_2024",
+      "Definition / method": "qcew all employment 2024",
+      "Units": "jobs",
+      "Source ID": "QCEW",
+      "Named source": "BLS Quarterly Census of Employment and Wages",
+      "Data period": "2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "qcew_trade_transport_utilities_annual_pay_2024",
+      "Definition / method": "qcew trade transport utilities annual pay 2024",
+      "Units": "USD/year",
+      "Source ID": "QCEW",
+      "Named source": "BLS Quarterly Census of Employment and Wages",
+      "Data period": "2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "qcew_trade_transport_utilities_employment_2024",
+      "Definition / method": "qcew trade transport utilities employment 2024",
+      "Units": "jobs",
+      "Source ID": "QCEW",
+      "Named source": "BLS Quarterly Census of Employment and Wages",
+      "Data period": "2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "qcew_manufacturing_annual_pay_2024",
+      "Definition / method": "qcew manufacturing annual pay 2024",
+      "Units": "USD/year",
+      "Source ID": "QCEW",
+      "Named source": "BLS Quarterly Census of Employment and Wages",
+      "Data period": "2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "qcew_manufacturing_employment_2024",
+      "Definition / method": "qcew manufacturing employment 2024",
+      "Units": "jobs",
+      "Source ID": "QCEW",
+      "Named source": "BLS Quarterly Census of Employment and Wages",
+      "Data period": "2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS"
+    },
+    {
+      "Field": "oews_all_mean_2024",
+      "Definition / method": "oews all mean 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_all_p25_2024",
+      "Definition / method": "oews all p25 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_all_median_2024",
+      "Definition / method": "oews all median 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_all_p75_2024",
+      "Definition / method": "oews all p75 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_financial_analyst_mean_2024",
+      "Definition / method": "oews financial analyst mean 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_financial_analyst_p25_2024",
+      "Definition / method": "oews financial analyst p25 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_financial_analyst_median_2024",
+      "Definition / method": "oews financial analyst median 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_financial_analyst_p75_2024",
+      "Definition / method": "oews financial analyst p75 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_financial_manager_mean_2024",
+      "Definition / method": "oews financial manager mean 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_financial_manager_p25_2024",
+      "Definition / method": "oews financial manager p25 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_financial_manager_median_2024",
+      "Definition / method": "oews financial manager median 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_financial_manager_p75_2024",
+      "Definition / method": "oews financial manager p75 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_accountant_mean_2024",
+      "Definition / method": "oews accountant mean 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_accountant_p25_2024",
+      "Definition / method": "oews accountant p25 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_accountant_median_2024",
+      "Definition / method": "oews accountant median 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_accountant_p75_2024",
+      "Definition / method": "oews accountant p75 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_financial_risk_specialist_mean_2024",
+      "Definition / method": "oews financial risk specialist mean 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_financial_risk_specialist_p25_2024",
+      "Definition / method": "oews financial risk specialist p25 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_financial_risk_specialist_median_2024",
+      "Definition / method": "oews financial risk specialist median 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_financial_risk_specialist_p75_2024",
+      "Definition / method": "oews financial risk specialist p75 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_budget_analyst_mean_2024",
+      "Definition / method": "oews budget analyst mean 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_budget_analyst_p25_2024",
+      "Definition / method": "oews budget analyst p25 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_budget_analyst_median_2024",
+      "Definition / method": "oews budget analyst median 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_budget_analyst_p75_2024",
+      "Definition / method": "oews budget analyst p75 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_personal_financial_advisor_mean_2024",
+      "Definition / method": "oews personal financial advisor mean 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_personal_financial_advisor_p25_2024",
+      "Definition / method": "oews personal financial advisor p25 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_personal_financial_advisor_median_2024",
+      "Definition / method": "oews personal financial advisor median 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_personal_financial_advisor_p75_2024",
+      "Definition / method": "oews personal financial advisor p75 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_logistician_mean_2024",
+      "Definition / method": "oews logistician mean 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_logistician_p25_2024",
+      "Definition / method": "oews logistician p25 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_logistician_median_2024",
+      "Definition / method": "oews logistician median 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_logistician_p75_2024",
+      "Definition / method": "oews logistician p75 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_industrial_engineer_mean_2024",
+      "Definition / method": "oews industrial engineer mean 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_industrial_engineer_p25_2024",
+      "Definition / method": "oews industrial engineer p25 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_industrial_engineer_median_2024",
+      "Definition / method": "oews industrial engineer median 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_industrial_engineer_p75_2024",
+      "Definition / method": "oews industrial engineer p75 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_purchasing_manager_mean_2024",
+      "Definition / method": "oews purchasing manager mean 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_purchasing_manager_p25_2024",
+      "Definition / method": "oews purchasing manager p25 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_purchasing_manager_median_2024",
+      "Definition / method": "oews purchasing manager median 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_purchasing_manager_p75_2024",
+      "Definition / method": "oews purchasing manager p75 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_buyer_purchasing_agent_mean_2024",
+      "Definition / method": "oews buyer purchasing agent mean 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_buyer_purchasing_agent_p25_2024",
+      "Definition / method": "oews buyer purchasing agent p25 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_buyer_purchasing_agent_median_2024",
+      "Definition / method": "oews buyer purchasing agent median 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_buyer_purchasing_agent_p75_2024",
+      "Definition / method": "oews buyer purchasing agent p75 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_transportation_manager_mean_2024",
+      "Definition / method": "oews transportation manager mean 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_transportation_manager_p25_2024",
+      "Definition / method": "oews transportation manager p25 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_transportation_manager_median_2024",
+      "Definition / method": "oews transportation manager median 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_transportation_manager_p75_2024",
+      "Definition / method": "oews transportation manager p75 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_operations_research_analyst_mean_2024",
+      "Definition / method": "oews operations research analyst mean 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_operations_research_analyst_p25_2024",
+      "Definition / method": "oews operations research analyst p25 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_operations_research_analyst_median_2024",
+      "Definition / method": "oews operations research analyst median 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "oews_operations_research_analyst_p75_2024",
+      "Definition / method": "oews operations research analyst p75 2024; regional occupational wage, not starting salary",
+      "Units": "USD/year",
+      "Source ID": "OEWS+MAP",
+      "Named source": "BLS Occupational Employment and Wage Statistics + BLS OEWS geographic definitions",
+      "Data period": "May 2024 / May 2024",
+      "Direction (proposed)": "Higher",
+      "Join": "County FIPS via wage region"
+    },
+    {
+      "Field": "temp_jan_f_2015_2024",
+      "Definition / method": "Calendar-month mean of 10 valid annual observations",
+      "Units": "°F",
+      "Source ID": "NOAA",
+      "Named source": "NOAA NCEI nClimDiv county temperature",
+      "Data period": "2015–2024",
+      "Direction (proposed)": "Within preferred range",
+      "Join": "NOAA code translated to county FIPS"
+    },
+    {
+      "Field": "temp_feb_f_2015_2024",
+      "Definition / method": "Calendar-month mean of 10 valid annual observations",
+      "Units": "°F",
+      "Source ID": "NOAA",
+      "Named source": "NOAA NCEI nClimDiv county temperature",
+      "Data period": "2015–2024",
+      "Direction (proposed)": "Within preferred range",
+      "Join": "NOAA code translated to county FIPS"
+    },
+    {
+      "Field": "temp_mar_f_2015_2024",
+      "Definition / method": "Calendar-month mean of 10 valid annual observations",
+      "Units": "°F",
+      "Source ID": "NOAA",
+      "Named source": "NOAA NCEI nClimDiv county temperature",
+      "Data period": "2015–2024",
+      "Direction (proposed)": "Within preferred range",
+      "Join": "NOAA code translated to county FIPS"
+    },
+    {
+      "Field": "temp_apr_f_2015_2024",
+      "Definition / method": "Calendar-month mean of 10 valid annual observations",
+      "Units": "°F",
+      "Source ID": "NOAA",
+      "Named source": "NOAA NCEI nClimDiv county temperature",
+      "Data period": "2015–2024",
+      "Direction (proposed)": "Within preferred range",
+      "Join": "NOAA code translated to county FIPS"
+    },
+    {
+      "Field": "temp_may_f_2015_2024",
+      "Definition / method": "Calendar-month mean of 10 valid annual observations",
+      "Units": "°F",
+      "Source ID": "NOAA",
+      "Named source": "NOAA NCEI nClimDiv county temperature",
+      "Data period": "2015–2024",
+      "Direction (proposed)": "Within preferred range",
+      "Join": "NOAA code translated to county FIPS"
+    },
+    {
+      "Field": "temp_jun_f_2015_2024",
+      "Definition / method": "Calendar-month mean of 10 valid annual observations",
+      "Units": "°F",
+      "Source ID": "NOAA",
+      "Named source": "NOAA NCEI nClimDiv county temperature",
+      "Data period": "2015–2024",
+      "Direction (proposed)": "Within preferred range",
+      "Join": "NOAA code translated to county FIPS"
+    },
+    {
+      "Field": "temp_jul_f_2015_2024",
+      "Definition / method": "Calendar-month mean of 10 valid annual observations",
+      "Units": "°F",
+      "Source ID": "NOAA",
+      "Named source": "NOAA NCEI nClimDiv county temperature",
+      "Data period": "2015–2024",
+      "Direction (proposed)": "Within preferred range",
+      "Join": "NOAA code translated to county FIPS"
+    },
+    {
+      "Field": "temp_aug_f_2015_2024",
+      "Definition / method": "Calendar-month mean of 10 valid annual observations",
+      "Units": "°F",
+      "Source ID": "NOAA",
+      "Named source": "NOAA NCEI nClimDiv county temperature",
+      "Data period": "2015–2024",
+      "Direction (proposed)": "Within preferred range",
+      "Join": "NOAA code translated to county FIPS"
+    },
+    {
+      "Field": "temp_sep_f_2015_2024",
+      "Definition / method": "Calendar-month mean of 10 valid annual observations",
+      "Units": "°F",
+      "Source ID": "NOAA",
+      "Named source": "NOAA NCEI nClimDiv county temperature",
+      "Data period": "2015–2024",
+      "Direction (proposed)": "Within preferred range",
+      "Join": "NOAA code translated to county FIPS"
+    },
+    {
+      "Field": "temp_oct_f_2015_2024",
+      "Definition / method": "Calendar-month mean of 10 valid annual observations",
+      "Units": "°F",
+      "Source ID": "NOAA",
+      "Named source": "NOAA NCEI nClimDiv county temperature",
+      "Data period": "2015–2024",
+      "Direction (proposed)": "Within preferred range",
+      "Join": "NOAA code translated to county FIPS"
+    },
+    {
+      "Field": "temp_nov_f_2015_2024",
+      "Definition / method": "Calendar-month mean of 10 valid annual observations",
+      "Units": "°F",
+      "Source ID": "NOAA",
+      "Named source": "NOAA NCEI nClimDiv county temperature",
+      "Data period": "2015–2024",
+      "Direction (proposed)": "Within preferred range",
+      "Join": "NOAA code translated to county FIPS"
+    },
+    {
+      "Field": "temp_dec_f_2015_2024",
+      "Definition / method": "Calendar-month mean of 10 valid annual observations",
+      "Units": "°F",
+      "Source ID": "NOAA",
+      "Named source": "NOAA NCEI nClimDiv county temperature",
+      "Data period": "2015–2024",
+      "Direction (proposed)": "Within preferred range",
+      "Join": "NOAA code translated to county FIPS"
+    },
+    {
+      "Field": "climate_complete_months",
+      "Definition / method": "Count of valid monthly averages",
+      "Units": "months",
+      "Source ID": "NOAA",
+      "Named source": "NOAA NCEI nClimDiv county temperature",
+      "Data period": "2015–2024",
+      "Direction (proposed)": "Not scored",
+      "Join": "NOAA code translated to county FIPS"
+    }
+  ],
+  "Read Me": [
+    {
+      "Topic": "Project",
+      "Details": "Next Stop: Adulthood — The Game of Adulting"
+    },
+    {
+      "Topic": "Scope",
+      "Details": "3,144 county records; 116 original fields; 50 states and DC."
+    },
+    {
+      "Topic": "Status",
+      "Details": "Compiled from Stage 4 CSV. Structural and coverage checks performed; full independent raw-source audit remains pending."
+    },
+    {
+      "Topic": "FIPS",
+      "Details": "Five-character text; preserve leading zeros."
+    },
+    {
+      "Topic": "Missing values",
+      "Details": "Blank means unavailable, not zero. Exclude from ranking if an active factor is missing; disclose excluded counts."
+    },
+    {
+      "Topic": "Climate",
+      "Details": "Ten valid annual observations per calendar month, 2015–2024. No imputation. Climate score = months within visitor range; only use complete 12-month records."
+    },
+    {
+      "Topic": "Salary",
+      "Details": "OEWS regional estimates, not county-specific or starting salaries. QCEW broad industry wages, not exact finance or supply-chain industry wages."
+    },
+    {
+      "Topic": "Dining",
+      "Details": "Establishment density, not customer ratings."
+    },
+    {
+      "Topic": "Scoring",
+      "Details": "Proposed directions in dictionary; final weights and active factor selection belong to website methodology. Avoid double counting."
+    },
+    {
+      "Topic": "Source dates",
+      "Details": "Data vintages shown; exact original download timestamps not independently audited."
+    },
+    {
+      "Topic": "New source",
+      "Details": "ACS S0801 joined by county FIPS; confirm against original class table."
+    },
+    {
+      "Topic": "Geography",
+      "Details": "Climate exceptions retained; possible boundary differences not independently resolved."
+    }
+  ]
+}

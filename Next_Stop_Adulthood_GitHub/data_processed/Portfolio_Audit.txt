@@ -1,0 +1,49 @@
+PASS | FIPS unique and five digits | (3144, 116)
+PASS | population | 3144/3144 agree including blanks; 3144 populated; mismatches: 
+PASS | age_20_24 | 3144/3144 agree including blanks; 3144 populated; mismatches: 
+PASS | age_25_34 | 3144/3144 agree including blanks; 3144 populated; mismatches: 
+PASS | drive_alone_pct | 3144/3144 agree including blanks; 3144 populated; mismatches: 
+PASS | transit_pct | 3144/3144 agree including blanks; 3144 populated; mismatches: 
+PASS | work_home_pct | 3144/3144 agree including blanks; 3144 populated; mismatches: 
+PASS | long_commute_pct | 3144/3144 agree including blanks; 3144 populated; mismatches: 
+PASS | commute_minutes | 3144/3144 agree including blanks; 3143 populated; mismatches: 
+PASS | median_household_income | 3144/3144 agree including blanks; 3143 populated; mismatches: 
+PASS | home_value_sep2026 | 3144/3144 agree including blanks; 3099 populated; mismatches: 
+PASS | rent_sep2026 | 3144/3144 agree including blanks; 1280 populated; mismatches: 
+PASS | Young adult percentage | 3144/3144 agree including blanks; 3144 populated; mismatches: 
+PASS | Rent / household income | 3144/3144 agree including blanks; 1280 populated; mismatches: 
+PASS | bars density | 3144/3144 agree including blanks; 1562 populated; mismatches: 
+PASS | full_service_restaurants density | 3144/3144 agree including blanks; 2858 populated; mismatches: 
+PASS | limited_service_restaurants density | 3144/3144 agree including blanks; 2687 populated; mismatches: 
+PASS | snack_beverage_shops density | 3144/3144 agree including blanks; 1905 populated; mismatches: 
+PASS | arts_recreation density | 3144/3144 agree including blanks; 2496 populated; mismatches: 
+PASS | retail density | 3144/3144 agree including blanks; 3124 populated; mismatches: 
+PASS | finance_establishments density | 3144/3144 agree including blanks; 3022 populated; mismatches: 
+PASS | transport_establishments density | 3144/3144 agree including blanks; 3002 populated; mismatches: 
+PASS | fitness density | 3144/3144 agree including blanks; 1314 populated; mismatches: 
+PASS | golf density | 3144/3144 agree including blanks; 1003 populated; mismatches: 
+PASS | cinemas density | 3144/3144 agree including blanks; 371 populated; mismatches: 
+PASS | Gazetteer latitude | 3144/3144 agree including blanks; 3144 populated; mismatches: 
+PASS | Gazetteer longitude | 3144/3144 agree including blanks; 3144 populated; mismatches: 
+PASS | Gazetteer land_sqmi | 3144/3144 agree including blanks; 3144 populated; mismatches: 
+PASS | USDA employment growth | 3144/3144 agree including blanks; 3132 populated; mismatches: 
+PASS | CBP bars | 3144/3144 agree including blanks; 1562 populated; mismatches: 
+PASS | CBP full_service_restaurants | 3144/3144 agree including blanks; 2858 populated; mismatches: 
+PASS | CBP limited_service_restaurants | 3144/3144 agree including blanks; 2687 populated; mismatches: 
+PASS | CBP snack_beverage_shops | 3144/3144 agree including blanks; 1905 populated; mismatches: 
+PASS | CBP arts_recreation | 3144/3144 agree including blanks; 2496 populated; mismatches: 
+PASS | CBP retail | 3144/3144 agree including blanks; 3124 populated; mismatches: 
+PASS | CBP finance_establishments | 3144/3144 agree including blanks; 3022 populated; mismatches: 
+PASS | CBP transport_establishments | 3144/3144 agree including blanks; 3002 populated; mismatches: 
+PASS | CBP fitness | 3144/3144 agree including blanks; 1314 populated; mismatches: 
+PASS | CBP golf | 3144/3144 agree including blanks; 1003 populated; mismatches: 
+PASS | CBP cinemas | 3144/3144 agree including blanks; 371 populated; mismatches: 
+PASS | Independent weighted score calculation | 1140 eligible
+PASS | Missing active values excluded | 
+PASS | Large county filter | 
+PASS | Retirement zero-return reference | {'Balance': 37000.0, 'Employee': 24000.0, 'Employer': 12000.0}
+PASS | Retirement contribution caps | {'Balance': 49000.0, 'Employee': 24500.0, 'Employer': 24500.0}
+NOT TESTED | Full raw reconciliation: QCEW, OEWS, NOAA, CHR; geographic crosswalk and original class-table comparison.
+NOT TESTED | Browser interaction, deployment, accessibility and mobile layout.
+RUBRIC | Five required components present in code; live public links and new-source comparison not verified.
+NOTE | Audit compares archived source files, not current external websites.
