@@ -38,9 +38,14 @@ PASS | CBP transport_establishments | 3144/3144 agree including blanks; 3002 pop
 PASS | CBP fitness | 3144/3144 agree including blanks; 1314 populated; mismatches: 
 PASS | CBP golf | 3144/3144 agree including blanks; 1003 populated; mismatches: 
 PASS | CBP cinemas | 3144/3144 agree including blanks; 371 populated; mismatches: 
-PASS | Independent weighted score calculation | 1140 eligible
+PASS | Independent weighted score calculation | 1122 eligible
 PASS | Missing active values excluded | 
 PASS | Large county filter | 
+PASS | bars-only eligibility | 
+PASS | unmatched counties remain missing | 
+PASS | Wyoming flagged medians withheld | 
+PASS | Hooker adjusted golf density | 
+PASS | original business fields preserved | 
 PASS | Retirement zero-return reference | {'Balance': 37000.0, 'Employee': 24000.0, 'Employer': 12000.0}
 PASS | Retirement contribution caps | {'Balance': 49000.0, 'Employee': 24500.0, 'Employer': 24500.0}
 NOT TESTED | Full raw reconciliation: QCEW, OEWS, NOAA, CHR; geographic crosswalk and original class-table comparison.
